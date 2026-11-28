@@ -2,9 +2,10 @@ extends CharacterBody2D
 
 
 const SPEED = 300.0
-const JUMP_VELOCITY = -800.0
+const JUMP_VELOCITY = -900.0
 const gravity = 2
 
+var c_timer = 0
 var animation = ""
 
 #for the land animation
@@ -38,6 +39,14 @@ func _physics_process(delta: float) -> void:
 			landTimer = 0
 	
 	if is_on_floor():
+		c_timer = 0.18
+	else:
+		if c_timer < 0:
+			c_timer = 0
+		else:
+			#print(c_timer)
+			c_timer -= delta
+	if is_on_floor() or c_timer > 0:
 		animation = "still(placeholder)"
 		if idleTimer>0.5:
 			$AnimatedSprite2D.play("idle")
@@ -57,7 +66,8 @@ func _physics_process(delta: float) -> void:
 		lastFrameUp = 0
 
 	# Handle jump.
-	if Input.is_action_just_pressed("jump") and is_on_floor():
+	if Input.is_action_just_pressed("jump") and c_timer > 0:
+		c_timer = 0
 		idleTimer=0
 		jumpTimer=0
 		velocity.y = JUMP_VELOCITY
@@ -82,7 +92,9 @@ func _physics_process(delta: float) -> void:
 func anim():
 	$AnimatedSprite2D.pause()
 	if animation == "jump":
-		if jumpTimer > 0.1:
+		if jumpTimer < 0.1:
+			$AnimatedSprite2D.animation ="jump"
+		else:
 			$AnimatedSprite2D.animation ="jump"
 			if lastDirection == "left":
 				if velocity.y<0:
@@ -102,10 +114,13 @@ func anim():
 					$AnimatedSprite2D.frame = 7
 				else:
 					$AnimatedSprite2D.frame = 3
-		else:
-			$AnimatedSprite2D.animation ="jump"
+			
 	elif landTimer < 0.1:
 		$AnimatedSprite2D.animation ="jump"
 		$AnimatedSprite2D.frame = 0
+	elif velocity.x<-5 && jumpTimer > 0.2:
+		$AnimatedSprite2D.play("left")
+	elif velocity.x>5 && jumpTimer > 0.2:
+		$AnimatedSprite2D.play("right")
 	else:
 		$AnimatedSprite2D.animation="still(placeholder)"
