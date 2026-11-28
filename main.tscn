@@ -31,6 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://dvsj1ff8c6sd5" path="res://assets/player/right2.png" id="14_jq2sk"]
 [ext_resource type="Texture2D" uid="uid://x5gh6u12dfo1" path="res://assets/player/right3.png" id="15_4k2k6"]
 [ext_resource type="Script" uid="uid://e2fbncmfrq8f" path="res://birb_enemy.gd" id="27_seu75"]
+[ext_resource type="Texture2D" uid="uid://cpk5kkw4ownd5" path="res://assets/birbEnemy/frame4.png" id="32_htxhm"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dtx53"]
 
@@ -70,7 +71,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_5vw27")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5vw27"]
-size = Vector2(44.999992, 96)
+size = Vector2(44.999992, 120)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7mycd"]
 load_path = "res://.godot/imported/jump2.png-4452b33ea2099c138a8340cfcc7e77c8.ctex"
@@ -243,10 +244,19 @@ animations = [{
 "loop": 0,
 "name": &"default",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_htxhm")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_632h5"]
-size = Vector2(47, 20)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_seu75"]
+radius = 23.0
+height = 46.0
 
 [node name="main" type="Node2D" unique_id=1666738709]
 script = ExtResource("1_ig7tw")
@@ -271,7 +281,7 @@ script = ExtResource("2_0xm2m")
 [node name="Camera2D" type="Camera2D" parent="start/player" unique_id=643030050]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="start/player" unique_id=1538596768]
-position = Vector2(-1.4999995, 21)
+position = Vector2(-1.4999995, 9)
 scale = Vector2(1.0000001, 1)
 shape = SubResource("RectangleShape2D_5vw27")
 
@@ -325,4 +335,4 @@ autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="start/birbEnemy" unique_id=1692247217]
 position = Vector2(105, -32)
-shape = SubResource("RectangleShape2D_632h5")
+shape = SubResource("CapsuleShape2D_seu75")

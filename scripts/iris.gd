@@ -18,12 +18,17 @@ func _physics_process(delta: float) -> void:
 	#
 	else:
 		#print("yes")
-		if position.x>0:
-			velocity.x = 2*-SPEED
-		elif position.x<0:
-			velocity.x = 2*SPEED
+		if position.x>0.1:
+			velocity.x = 4*dist_calc(position.x)*-SPEED
+		elif position.x<-0.1:
+			velocity.x = 4*dist_calc(position.x)*SPEED
 		#else:
 			#print("yeaa")
 			#velocity.x = 0
 	move_and_slide()
 	# Get the input direction and handle the movement/deceleration.
+	
+func dist_calc(num: float):
+	#print(num)
+	#print( 2/(1+exp(-abs(0.01*num)))-1 )
+	return 2/(1+exp(-abs(0.01*num)))-1	
