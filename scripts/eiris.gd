@@ -24,4 +24,3 @@ func blink():
 	timer = 0
 	$AnimatedSprite2D.play()
 	between = randf_range(0.5,8)
-	

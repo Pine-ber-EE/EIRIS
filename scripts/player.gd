@@ -10,6 +10,7 @@ var animation = ""
 
 #for the land animation
 var lastFrameUp = 0
+var lastVelocity = 0
 
 #which direction was pressed last
 var lastDirection = "right"
@@ -22,7 +23,7 @@ var landTimer = 0
 
 func _physics_process(delta: float) -> void:
 	
-	#print(velocity.y)
+	print(lastVelocity)
 	
 	# Add the gravity.
 	if $AnimatedSprite2D.animation == "jump":
@@ -35,7 +36,7 @@ func _physics_process(delta: float) -> void:
 	landTimer = landTimer + delta
 	if is_on_floor():
 		idleTimer = idleTimer+delta
-		if lastFrameUp == 1:
+		if lastFrameUp == 1 && lastVelocity > 600:
 			landTimer = 0
 	
 	if is_on_floor():
@@ -64,9 +65,11 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta * gravity
 	else:
 		lastFrameUp = 0
-
+	
+	lastVelocity=velocity.y
 	# Handle jump.
 	if Input.is_action_just_pressed("jump") and c_timer > 0:
+		print("yes")
 		c_timer = 0
 		idleTimer=0
 		jumpTimer=0

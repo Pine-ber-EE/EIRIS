@@ -1,0 +1,416 @@
+[gd_scene format=3 uid="uid://cfkr7qkismjs6"]
+
+[ext_resource type="Script" uid="uid://dv15aamewrade" path="res://scripts/start.gd" id="1_ycbhe"]
+[ext_resource type="Texture2D" uid="uid://b6jsx71a27tue" path="res://assets/mushroomBiome/dirt2smear.png" id="2_ycbhe"]
+[ext_resource type="Texture2D" uid="uid://c4y34003urdys" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush1.png" id="3_5xbah"]
+[ext_resource type="Texture2D" uid="uid://dahb7i16w1308" path="res://assets/mushroomBiome/dirt2.png" id="4_pxum8"]
+[ext_resource type="Texture2D" uid="uid://b1dopj1u5igky" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush7.png" id="5_vdf25"]
+[ext_resource type="Texture2D" uid="uid://ddcb3lttps6ni" path="res://assets/mushroomBiome/grass.png" id="6_0v776"]
+[ext_resource type="Texture2D" uid="uid://klvmowovd0gb" path="res://assets/mushroomBiome/dirt1.png" id="7_k41c7"]
+[ext_resource type="Texture2D" uid="uid://ba7xswo2mfdpu" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush6.png" id="8_i5q5x"]
+[ext_resource type="Texture2D" uid="uid://na6ae27gm5lg" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush11.png" id="9_q1j5q"]
+[ext_resource type="Texture2D" uid="uid://bvvn6ffi1a5vk" path="res://assets/mushroomBiome/cloud1.png" id="10_wqbfb"]
+[ext_resource type="Texture2D" uid="uid://dys21whg2xker" path="res://assets/mushroomBiome/cloud2.png" id="11_mat1i"]
+[ext_resource type="Texture2D" uid="uid://42seoiv6f77a" path="res://assets/mushroomBiome/logo.png" id="12_mrvu1"]
+[ext_resource type="Texture2D" uid="uid://d1xbs0kadgynp" path="res://assets/mushroomBiome/pressspace.png" id="13_w0io0"]
+[ext_resource type="Texture2D" uid="uid://bsaxkcx76tg14" path="res://assets/mushroomBiome/backgroundgradient.png" id="14_o3l68"]
+[ext_resource type="Script" uid="uid://c2gjouvhe655g" path="res://scripts/layer_3.gd" id="15_uit24"]
+[ext_resource type="Texture2D" uid="uid://bm76q2yx3mnsi" path="res://assets/mushroomBiome/mushrooms/backmush1.png" id="16_lu225"]
+[ext_resource type="Texture2D" uid="uid://f21u3t5ck3a7" path="res://assets/mushroomBiome/mushrooms/backmush2.png" id="17_nnn2t"]
+[ext_resource type="Texture2D" uid="uid://wjrwx6gp08b4" path="res://assets/mushroomBiome/mushrooms/backmush3.png" id="18_rq2mq"]
+[ext_resource type="Texture2D" uid="uid://cpd605roer0sp" path="res://assets/mushroomBiome/mushrooms/backmush4.png" id="19_4pauv"]
+[ext_resource type="Script" uid="uid://d20n423w1etgw" path="res://scripts/layer_7.gd" id="19_ok6jj"]
+[ext_resource type="Texture2D" uid="uid://c2gr3518n5yw7" path="res://assets/mushroomBiome/mushrooms/mushstem1.png" id="20_1b8xm"]
+[ext_resource type="Texture2D" uid="uid://di5smj1i6w17l" path="res://assets/mushroomBiome/mushrooms/mushstem2.png" id="21_eapy6"]
+[ext_resource type="Texture2D" uid="uid://dayhqce0733jn" path="res://assets/mushroomBiome/gradient.png" id="22_e1fbg"]
+[ext_resource type="Texture2D" uid="uid://gaqq41o02mqc" path="res://assets/mushroomBiome/mushrooms/mushcap1.png" id="23_yl6gq"]
+[ext_resource type="Texture2D" uid="uid://cr5nvo6smabip" path="res://assets/mushroomBiome/mushrooms/mushcap2.png" id="24_7168k"]
+[ext_resource type="Texture2D" uid="uid://c5b7f81blaod" path="res://assets/mushroomBiome/mushrooms/cap1high1.png" id="25_4ev5o"]
+[ext_resource type="Texture2D" uid="uid://b0w2uqj6mr3k3" path="res://assets/mushroomBiome/mushrooms/cap1high2.png" id="26_4bmro"]
+[ext_resource type="Texture2D" uid="uid://c4dtt648qwn35" path="res://assets/mushroomBiome/mushrooms/cap1high3.png" id="27_d3lg5"]
+[ext_resource type="Texture2D" uid="uid://cio2bhyjvvaf" path="res://assets/mushroomBiome/mushrooms/cap2high1.png" id="28_avagy"]
+[ext_resource type="Texture2D" uid="uid://2tx86efd65e7" path="res://assets/mushroomBiome/mushrooms/cap2high2.png" id="29_pf0vb"]
+[ext_resource type="Texture2D" uid="uid://cl3xjqy4dngua" path="res://assets/mushroomBiome/mushrooms/cap2high3.png" id="30_yng0n"]
+[ext_resource type="Texture2D" uid="uid://c2bhvdylvmsrd" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush2.png" id="32_48brp"]
+[ext_resource type="Texture2D" uid="uid://bm5ghpmovc558" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush3.png" id="33_gkehq"]
+[ext_resource type="Texture2D" uid="uid://ijwx3wd5euhc" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush4.png" id="34_dxf2e"]
+[ext_resource type="Texture2D" uid="uid://cvux6q0k0imcy" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush5.png" id="35_mid2h"]
+[ext_resource type="Texture2D" uid="uid://cusrjy6hl6m2j" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush8.png" id="36_3xk0u"]
+[ext_resource type="Texture2D" uid="uid://dcpai8eudpfa3" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush9.png" id="37_8vmy2"]
+[ext_resource type="Texture2D" uid="uid://d0sfkq7lu27w1" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush10.png" id="38_srdhj"]
+[ext_resource type="Texture2D" uid="uid://bwpj8it27av2h" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush12.png" id="39_aleiw"]
+[ext_resource type="Texture2D" uid="uid://cea2bash4wst7" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush13.png" id="40_wekep"]
+[ext_resource type="Texture2D" uid="uid://ca0g3khkc0rmt" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush14.png" id="41_musx2"]
+[ext_resource type="Texture2D" uid="uid://wambq6b8j4nr" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush15.png" id="42_fu2ey"]
+[ext_resource type="Texture2D" uid="uid://6t2cwoqeku6j" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush16.png" id="43_ukar0"]
+[ext_resource type="Texture2D" uid="uid://blbhumijukri1" path="res://assets/mushroomBiome/mushrooms/yellowmushrooms/yelmush17.png" id="44_oja6t"]
+[ext_resource type="AudioStream" uid="uid://cbtqbnnbx0duh" path="res://assets/mushroomBiome/mushrooms/music/Cipher.mp3" id="45_ajick"]
+[ext_resource type="AudioStream" uid="uid://c1cpja0utnlja" path="res://assets/mushroomBiome/whoo.mp3" id="46_aysv7"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4w656"]
+load_path = "res://.godot/imported/backback.png-9c497143b271b1e707227ffa3fd61549.ctex"
+
+[sub_resource type="Gradient" id="Gradient_w48qg"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vivmo"]
+load_path = "res://.godot/imported/dirt1.png-de25c9f2d92191bb84a9454ea1d0ce62.ctex"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1bkr4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_4ev5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_4bmro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_d3lg5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_632h5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_avagy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_pf0vb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_yng0n")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="mushroom" type="Node2D" unique_id=776649222]
+script = ExtResource("1_ycbhe")
+
+[node name="layer1" type="Parallax2D" parent="." unique_id=506490298]
+
+[node name="Sprite2D" type="Sprite2D" parent="layer1" unique_id=704231332]
+position = Vector2(0, -7918.5)
+scale = Vector2(1.476923, 28.548716)
+texture = SubResource("CompressedTexture2D_4w656")
+
+[node name="scrolldown" type="Parallax2D" parent="." unique_id=124381844]
+
+[node name="dirt1" type="Sprite2D" parent="scrolldown" unique_id=1838055336]
+position = Vector2(211, -1144.25)
+scale = Vector2(1.6491228, 1.4426751)
+texture = ExtResource("2_ycbhe")
+
+[node name="dirt4" type="Sprite2D" parent="scrolldown" unique_id=1219438508]
+position = Vector2(473, -3272)
+scale = Vector2(1.6491228, 12.350318)
+
+[node name="mush1" type="Sprite2D" parent="scrolldown" unique_id=772113008]
+position = Vector2(293.8, -1258.9952)
+scale = Vector2(1.1125003, 0.9769647)
+texture = ExtResource("3_5xbah")
+
+[node name="dirt2" type="Sprite2D" parent="scrolldown" unique_id=993116965]
+position = Vector2(-302.00003, -3082.0002)
+scale = Vector2(0.69590634, 0.63853604)
+texture = ExtResource("4_pxum8")
+
+[node name="mush2" type="Sprite2D" parent="scrolldown" unique_id=35259791]
+position = Vector2(57.000008, -1250)
+scale = Vector2(0.59246576, 0.69615316)
+texture = ExtResource("5_vdf25")
+
+[node name="dirt3" type="Sprite2D" parent="scrolldown" unique_id=1956626330]
+position = Vector2(30.124968, -7234)
+scale = Vector2(1.6806245, 21.358496)
+texture = ExtResource("6_0v776")
+
+[node name="Sprite2D" type="Sprite2D" parent="scrolldown" unique_id=2140535631]
+position = Vector2(36.00002, -5389.649)
+rotation = 3.1415927
+scale = Vector2(1.7603678, 48.232044)
+texture = ExtResource("7_k41c7")
+
+[node name="mush3" type="Sprite2D" parent="scrolldown" unique_id=851865389]
+position = Vector2(-131.00002, -4774)
+rotation = 3.1415927
+scale = Vector2(0.77968454, 1.5844016)
+texture = ExtResource("8_i5q5x")
+
+[node name="mush4" type="Sprite2D" parent="scrolldown" unique_id=1845805435]
+position = Vector2(88, -4873)
+texture = ExtResource("9_q1j5q")
+
+[node name="cloud1" type="Sprite2D" parent="scrolldown" unique_id=1291544045]
+position = Vector2(-289, -15660)
+texture = ExtResource("10_wqbfb")
+
+[node name="cloud2" type="Sprite2D" parent="scrolldown" unique_id=883127008]
+position = Vector2(298, -15930)
+texture = ExtResource("11_mat1i")
+
+[node name="cloud3" type="Sprite2D" parent="scrolldown" unique_id=1645530441]
+position = Vector2(-239, -12396)
+scale = Vector2(0.96827954, 2.652188)
+texture = ExtResource("10_wqbfb")
+flip_h = true
+
+[node name="cloud4" type="Sprite2D" parent="scrolldown" unique_id=308879610]
+position = Vector2(265.25, -14733.5)
+scale = Vector2(0.6641631, 1.8347445)
+texture = ExtResource("11_mat1i")
+flip_h = true
+
+[node name="logo" type="Sprite2D" parent="scrolldown" unique_id=1899361941]
+position = Vector2(-10, -15918)
+texture = ExtResource("12_mrvu1")
+
+[node name="Sprite2D2" type="Sprite2D" parent="scrolldown" unique_id=912917587]
+position = Vector2(0, -15603)
+texture = ExtResource("13_w0io0")
+
+[node name="layer2" type="Parallax2D" parent="." unique_id=171115913]
+scroll_scale = Vector2(0.6, 0.6)
+scroll_offset = Vector2(100, 430)
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="layer2" unique_id=1957198086]
+position = Vector2(0, 24)
+amount = 100
+texture = ExtResource("14_o3l68")
+speed_scale = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(800, 1)
+direction = Vector2(0, -1)
+gravity = Vector2(0, 200)
+initial_velocity_min = 200.0
+initial_velocity_max = 400.0
+color_ramp = SubResource("Gradient_w48qg")
+
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="layer2" unique_id=454699976]
+position = Vector2(0, 24)
+amount = 20
+texture = ExtResource("14_o3l68")
+speed_scale = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(800, 1)
+direction = Vector2(0, -1)
+gravity = Vector2(0, 200)
+initial_velocity_min = 200.0
+initial_velocity_max = 400.0
+color = Color(0.4392157, 0.8980392, 1, 1)
+color_ramp = SubResource("Gradient_w48qg")
+
+[node name="layer3" type="Parallax2D" parent="." unique_id=1850616536]
+scroll_scale = Vector2(0.93, 0.93)
+scroll_offset = Vector2(30, 20)
+script = ExtResource("15_uit24")
+
+[node name="mush1" type="Sprite2D" parent="layer3" unique_id=1479094654]
+position = Vector2(-527, 262)
+texture = ExtResource("16_lu225")
+
+[node name="mush2" type="Sprite2D" parent="layer3" unique_id=146898581]
+position = Vector2(-450, 236)
+texture = ExtResource("17_nnn2t")
+
+[node name="mush3" type="Sprite2D" parent="layer3" unique_id=474675858]
+position = Vector2(144, 241)
+texture = ExtResource("18_rq2mq")
+
+[node name="mush4" type="Sprite2D" parent="layer3" unique_id=1807340386]
+position = Vector2(525, 235)
+texture = ExtResource("19_4pauv")
+
+[node name="layer4" type="Parallax2D" parent="." unique_id=1103545183]
+scroll_scale = Vector2(0.99, 0.99)
+
+[node name="stem1" type="Sprite2D" parent="layer4" unique_id=1191863476]
+position = Vector2(-89, 214)
+texture = ExtResource("20_1b8xm")
+
+[node name="stem2" type="Sprite2D" parent="layer4" unique_id=400518483]
+position = Vector2(319, 149)
+texture = ExtResource("21_eapy6")
+
+[node name="gradient" type="Parallax2D" parent="." unique_id=332563077]
+scroll_scale = Vector2(0.5, 0.5)
+scroll_offset = Vector2(300, 200)
+
+[node name="Sprite2D" type="Sprite2D" parent="gradient" unique_id=1909409092]
+modulate = Color(1, 1, 1, 0.5529412)
+position = Vector2(42.999992, -57.999992)
+scale = Vector2(1.266105, 1.4564394)
+texture = ExtResource("22_e1fbg")
+
+[node name="layer5" type="Parallax2D" parent="." unique_id=625079588]
+
+[node name="ground" type="Sprite2D" parent="layer5" unique_id=311279853]
+position = Vector2(-22, 316.00003)
+scale = Vector2(1.3295342, 2.131579)
+texture = SubResource("CompressedTexture2D_vivmo")
+
+[node name="platform" type="Sprite2D" parent="layer5" unique_id=1307048389]
+position = Vector2(-339, -186)
+texture = ExtResource("4_pxum8")
+
+[node name="cap1" type="Sprite2D" parent="layer5" unique_id=2094130804]
+position = Vector2(-113, 73)
+texture = ExtResource("23_yl6gq")
+
+[node name="cap2" type="Sprite2D" parent="layer5" unique_id=1239610516]
+position = Vector2(315, -50)
+texture = ExtResource("24_7168k")
+
+[node name="layer6" type="Parallax2D" parent="." unique_id=2027374852]
+
+[node name="highlight1" type="AnimatedSprite2D" parent="layer6" unique_id=614374494]
+position = Vector2(-116, 72)
+sprite_frames = SubResource("SpriteFrames_1bkr4")
+autoplay = "default"
+
+[node name="highlight2" type="AnimatedSprite2D" parent="layer6" unique_id=1113899041]
+position = Vector2(317, -51)
+sprite_frames = SubResource("SpriteFrames_632h5")
+autoplay = "default"
+
+[node name="layer7" type="Parallax2D" parent="." unique_id=1922604996]
+scroll_scale = Vector2(1.1, 1.1)
+script = ExtResource("19_ok6jj")
+
+[node name="mush1" type="Node2D" parent="layer7" unique_id=460251764]
+position = Vector2(-560, 286)
+
+[node name="mush1sprite" type="Sprite2D" parent="layer7/mush1" unique_id=62474436]
+position = Vector2(-5, -15)
+texture = ExtResource("3_5xbah")
+
+[node name="mush2" type="Node2D" parent="layer7" unique_id=1155547909]
+position = Vector2(-436, 290)
+
+[node name="mush2sprtie" type="Sprite2D" parent="layer7/mush2" unique_id=1253495250]
+position = Vector2(-1, 0)
+texture = ExtResource("32_48brp")
+
+[node name="mush3" type="Node2D" parent="layer7" unique_id=439869483]
+position = Vector2(-395, 293)
+
+[node name="mush3sprite" type="Sprite2D" parent="layer7/mush3" unique_id=1096904859]
+position = Vector2(2, -16)
+texture = ExtResource("33_gkehq")
+
+[node name="mush4" type="Node2D" parent="layer7" unique_id=755973368]
+position = Vector2(-292, 295)
+
+[node name="mush4sprite" type="Sprite2D" parent="layer7/mush4" unique_id=1592356648]
+position = Vector2(-6, -29)
+texture = ExtResource("34_dxf2e")
+
+[node name="mush5" type="Node2D" parent="layer7" unique_id=179273165]
+position = Vector2(-269, 294)
+
+[node name="mush4sprite" type="Sprite2D" parent="layer7/mush5" unique_id=898123973]
+position = Vector2(-1, -17)
+texture = ExtResource("35_mid2h")
+
+[node name="mush6" type="Node2D" parent="layer7" unique_id=1189997837]
+position = Vector2(48, 294)
+
+[node name="mush6sprite" type="Sprite2D" parent="layer7/mush6" unique_id=1934900423]
+position = Vector2(3, -21)
+texture = ExtResource("8_i5q5x")
+
+[node name="mush7" type="Node2D" parent="layer7" unique_id=604754547]
+position = Vector2(192, 298)
+
+[node name="mush7sprite" type="Sprite2D" parent="layer7/mush7" unique_id=1902468088]
+position = Vector2(2, -26)
+texture = ExtResource("5_vdf25")
+
+[node name="mush8" type="Node2D" parent="layer7" unique_id=240143056]
+position = Vector2(226, 287)
+
+[node name="mush8sprite" type="Sprite2D" parent="layer7/mush8" unique_id=1195532544]
+texture = ExtResource("36_3xk0u")
+
+[node name="mush9" type="Node2D" parent="layer7" unique_id=449104795]
+position = Vector2(268, 292)
+
+[node name="mush9sprite" type="Sprite2D" parent="layer7/mush9" unique_id=1971421305]
+position = Vector2(0, -15)
+texture = ExtResource("37_8vmy2")
+
+[node name="mush10" type="Node2D" parent="layer7" unique_id=1597839092]
+position = Vector2(526, 284)
+
+[node name="mush10sprite" type="Sprite2D" parent="layer7/mush10" unique_id=202852420]
+position = Vector2(-7, -16)
+texture = ExtResource("38_srdhj")
+
+[node name="mush11" type="Node2D" parent="layer7" unique_id=254475736]
+position = Vector2(455, 285)
+
+[node name="mush11sprite" type="Sprite2D" parent="layer7/mush11" unique_id=134733756]
+texture = ExtResource("9_q1j5q")
+
+[node name="mush12" type="Node2D" parent="layer7" unique_id=1583461350]
+position = Vector2(396, 282)
+
+[node name="mush12sprite" type="Sprite2D" parent="layer7/mush12" unique_id=1424939615]
+position = Vector2(5, -15)
+texture = ExtResource("39_aleiw")
+
+[node name="mush13" type="Node2D" parent="layer7" unique_id=672382264]
+position = Vector2(-484, -226)
+
+[node name="mush13sprite" type="Sprite2D" parent="layer7/mush13" unique_id=612040784]
+position = Vector2(-16, -12)
+texture = ExtResource("40_wekep")
+
+[node name="mush14" type="Node2D" parent="layer7" unique_id=1986595542]
+position = Vector2(-422, -251)
+
+[node name="mush14sprite" type="Sprite2D" parent="layer7/mush14" unique_id=1383528917]
+position = Vector2(-1, 3)
+texture = ExtResource("41_musx2")
+
+[node name="mush15" type="Node2D" parent="layer7" unique_id=440566326]
+position = Vector2(-375, -248)
+
+[node name="mush19" type="Sprite2D" parent="layer7/mush15" unique_id=2066103211]
+position = Vector2(4, -23)
+texture = ExtResource("42_fu2ey")
+
+[node name="mush16" type="Node2D" parent="layer7" unique_id=24352388]
+position = Vector2(-290, -255)
+
+[node name="mush16sprite" type="Sprite2D" parent="layer7/mush16" unique_id=2018572536]
+position = Vector2(1, -20)
+texture = ExtResource("43_ukar0")
+
+[node name="mush17" type="Node2D" parent="layer7" unique_id=164942477]
+position = Vector2(-231, -248)
+
+[node name="mush17sprite" type="Sprite2D" parent="layer7/mush17" unique_id=1164795337]
+position = Vector2(6, -10)
+texture = ExtResource("44_oja6t")
+
+[node name="mush18" type="Node2D" parent="layer7" unique_id=1538763779]
+position = Vector2(-322, -253)
+
+[node name="mush18sprite" type="Sprite2D" parent="layer7/mush18" unique_id=154499240]
+position = Vector2(-1, 1)
+texture = ExtResource("9_q1j5q")
+
+[node name="audio" type="Node2D" parent="." unique_id=358887041]
+
+[node name="cipher" type="AudioStreamPlayer2D" parent="audio" unique_id=174457952]
+stream = ExtResource("45_ajick")
+
+[node name="whoo" type="AudioStreamPlayer" parent="audio" unique_id=1464256494]
+stream = ExtResource("46_aysv7")
