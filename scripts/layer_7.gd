@@ -7,8 +7,9 @@ var mod
 
 
 func _ready() -> void:
-	scroll_offset.x=-70
-	scroll_offset.y=-30
+	#scroll_offset.x=-70
+	#scroll_offset.y=-30
+	pass
 
 
 func _process(delta: float) -> void:

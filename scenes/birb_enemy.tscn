@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://l6qg2krlf38e"]
+
+[ext_resource type="Script" uid="uid://e2fbncmfrq8f" path="res://birb_enemy.gd" id="1_sxrak"]
+[ext_resource type="Texture2D" uid="uid://bgkaijxxpf2e0" path="res://assets/birbEnemy/frame2.png" id="2_xgcjr"]
+[ext_resource type="Texture2D" uid="uid://cvwlscok6cd7o" path="res://assets/birbEnemy/frame3.png" id="3_780le"]
+[ext_resource type="Texture2D" uid="uid://ce55vvpfspqqk" path="res://assets/birbEnemy/frame0.png" id="4_w13rm"]
+[ext_resource type="Texture2D" uid="uid://dvifpnm0ucnsk" path="res://assets/birbEnemy/frame1.png" id="5_omy5v"]
+[ext_resource type="Texture2D" uid="uid://cpk5kkw4ownd5" path="res://assets/birbEnemy/frame4.png" id="6_f6k1w"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1bkr4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xgcjr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_780le")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_w13rm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_omy5v")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_f6k1w")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_seu75"]
+radius = 23.0
+height = 46.0
+
+[node name="birbEnemy" type="CharacterBody2D" unique_id=21241581]
+script = ExtResource("1_sxrak")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1118590529]
+position = Vector2(109, -35)
+scale = Vector2(0.21602792, 0.2160279)
+sprite_frames = SubResource("SpriteFrames_1bkr4")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1650928635]
+position = Vector2(105, -32)
+shape = SubResource("CapsuleShape2D_seu75")

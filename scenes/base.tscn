@@ -1,0 +1,252 @@
+[gd_scene format=3 uid="uid://c21wyfux6jbt2"]
+
+[ext_resource type="Script" uid="uid://8poahyblrfxk" path="res://scripts/player.gd" id="2_rtpsq"]
+[ext_resource type="Script" uid="uid://cmo17fcn4u138" path="res://scripts/camera_2d.gd" id="3_ei55q"]
+[ext_resource type="Texture2D" uid="uid://dfsgcsnppqyu7" path="res://assets/player/character.png" id="4_65va3"]
+[ext_resource type="Texture2D" uid="uid://xrs5h15e0nfk" path="res://assets/player/still1.png" id="5_b73mi"]
+[ext_resource type="Texture2D" uid="uid://cxxvmm0ytyh82" path="res://assets/player/still2.png" id="6_qty1u"]
+[ext_resource type="Texture2D" uid="uid://72p6pya7b2nm" path="res://assets/player/jump1.png" id="7_yjh04"]
+[ext_resource type="Texture2D" uid="uid://iki0rmgme15i" path="res://assets/player/jump3.png" id="8_sa2y1"]
+[ext_resource type="Texture2D" uid="uid://col2rke7b44bk" path="res://assets/player/jump6.png" id="9_wklje"]
+[ext_resource type="Texture2D" uid="uid://235o3kqysxb" path="res://assets/player/jump8.png" id="10_7wyq8"]
+[ext_resource type="Texture2D" uid="uid://dusr20rf2sxds" path="res://assets/player/left3.png" id="11_wt3to"]
+[ext_resource type="Texture2D" uid="uid://x5gh6u12dfo1" path="res://assets/player/right3.png" id="12_npva4"]
+[ext_resource type="Texture2D" uid="uid://buucv3ckffug6" path="res://assets/player/right0.png" id="13_v7bl5"]
+[ext_resource type="Texture2D" uid="uid://4ooapwq1lkfy" path="res://assets/player/right1.png" id="14_q5qra"]
+[ext_resource type="Texture2D" uid="uid://dvsj1ff8c6sd5" path="res://assets/player/right2.png" id="15_pma8h"]
+[ext_resource type="Texture2D" uid="uid://d2jpeencbrpod" path="res://assets/player/sitting.png" id="16_ursji"]
+[ext_resource type="Script" uid="uid://d1dujsc5v12al" path="res://scripts/eiris.gd" id="17_o58lq"]
+[ext_resource type="Texture2D" uid="uid://dqbmsytqn8gke" path="res://assets/player/eiris/eyewhites.png" id="18_nap7k"]
+[ext_resource type="Script" uid="uid://crnewhougpmwf" path="res://scripts/iris.gd" id="19_wrw0k"]
+[ext_resource type="Texture2D" uid="uid://do4hrjadu8k05" path="res://assets/player/eiris/eiris.png" id="20_r4etu"]
+[ext_resource type="Texture2D" uid="uid://rd5uiq5ucbr7" path="res://assets/player/eiris/highlights.png" id="21_28y3w"]
+[ext_resource type="Texture2D" uid="uid://ds3yjo06rfpch" path="res://assets/player/eiris/eye.png" id="22_wej65"]
+[ext_resource type="Texture2D" uid="uid://14g4c6tt4t5g" path="res://assets/player/eiris/blink1.png" id="23_nmv87"]
+[ext_resource type="Texture2D" uid="uid://san0kjnltgt7" path="res://assets/player/eiris/blink2.png" id="24_uha2c"]
+[ext_resource type="Texture2D" uid="uid://dn7haxj5l8mcm" path="res://assets/player/eiris/blink3.png" id="25_j20ml"]
+[ext_resource type="Texture2D" uid="uid://cs3i7vxtyhmh1" path="res://assets/player/eiris/blink4.png" id="26_3xwmo"]
+[ext_resource type="Texture2D" uid="uid://dipm0di1c3nvv" path="res://assets/player/eiris/close.png" id="27_ebu1y"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_dtx53"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7mycd"]
+load_path = "res://.godot/imported/jump2.png-4452b33ea2099c138a8340cfcc7e77c8.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5vw27"]
+load_path = "res://.godot/imported/jump4.png-3b128c65565edea980739ea6bee24943.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kek77"]
+load_path = "res://.godot/imported/jump5.png-6ec0bab4f88ef00f9831d2b1e4ff2192.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dg77c"]
+load_path = "res://.godot/imported/jump7.png-4b3c467114c670f9bfbd58564a14980d.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ycdy4"]
+load_path = "res://.godot/imported/jump9.png-9d5762a0653323a29b1edf4fb180d2ab.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lswn8"]
+load_path = "res://.godot/imported/left0.png-40ac1bd6efbe2cac99d2ab828b86b3a7.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a6jrf"]
+load_path = "res://.godot/imported/left1.png-5d225f0ca66e0a4f2602d2bc0ecae415.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xuqvo"]
+load_path = "res://.godot/imported/left2.png-2140c88ff62b7c6b93419c48fc378979.ctex"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dtx53"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_65va3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_b73mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qty1u")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_yjh04")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_7mycd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sa2y1")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_5vw27")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_kek77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wklje")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_dg77c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7wyq8")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_ycdy4")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_wt3to")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_lswn8")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_a6jrf")
+}, {
+"duration": 1.0,
+"texture": SubResource("CompressedTexture2D_xuqvo")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_npva4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_v7bl5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_q5qra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_pma8h")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_ursji")
+}],
+"loop": 1,
+"name": &"sitting",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_65va3")
+}],
+"loop": 1,
+"name": &"still(placeholder)",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pxum8"]
+radius = 14.499997
+height = 120.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_632h5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_wej65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_nmv87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_uha2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_j20ml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_3xwmo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ebu1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_j20ml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_uha2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_nmv87")
+}],
+"loop": 0,
+"name": &"blink",
+"speed": 50.0
+}]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_82xsv"]
+load_path = "res://.godot/imported/outline.png-8585a27a6e96ba35eb92333424ed3a10.ctex"
+
+[node name="base" type="Node2D" unique_id=120740337]
+
+[node name="floor" type="StaticBody2D" parent="." unique_id=923662763]
+position = Vector2(2, 332)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="floor" unique_id=21856089]
+shape = SubResource("WorldBoundaryShape2D_dtx53")
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=44443561]
+script = ExtResource("2_rtpsq")
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=1954416060]
+script = ExtResource("3_ei55q")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="player" unique_id=229554537]
+position = Vector2(0, -2.3841858e-07)
+scale = Vector2(0.38914028, 0.3891403)
+sprite_frames = SubResource("SpriteFrames_dtx53")
+animation = &"sitting"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=1716518668]
+position = Vector2(-1.4999995, 9)
+scale = Vector2(1.0000001, 1)
+shape = SubResource("CapsuleShape2D_pxum8")
+
+[node name="eiris" type="Node2D" parent="." unique_id=1456608138]
+script = ExtResource("17_o58lq")
+
+[node name="whites" type="Sprite2D" parent="eiris" unique_id=1665410180]
+position = Vector2(0, 18.999996)
+scale = Vector2(0.041025642, 0.041025635)
+texture = ExtResource("18_nap7k")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="eiris/whites" unique_id=1520641584]
+script = ExtResource("19_wrw0k")
+
+[node name="eiris" type="Sprite2D" parent="eiris/whites/CharacterBody2D" unique_id=1173882969]
+position = Vector2(0, -24.375)
+scale = Vector2(0.99999994, 1)
+texture = ExtResource("20_r4etu")
+
+[node name="highlights" type="Sprite2D" parent="eiris" unique_id=943980909]
+position = Vector2(0, 19)
+scale = Vector2(0.037606854, 0.03760684)
+texture = ExtResource("21_28y3w")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="eiris" unique_id=817958911]
+position = Vector2(0, 19)
+scale = Vector2(0.041025653, 0.041025642)
+sprite_frames = SubResource("SpriteFrames_632h5")
+animation = &"blink"
+
+[node name="outline" type="Sprite2D" parent="eiris" unique_id=1649797483]
+position = Vector2(0, 17.000004)
+scale = Vector2(-0.041212313, -0.041212164)
+texture = SubResource("CompressedTexture2D_82xsv")
