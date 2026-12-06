@@ -26,6 +26,7 @@ func _process(delta: float) -> void:
 		$audio/whoo.play()
 		whoosh = 1
 	$base/player/Camera2D.start = start
+	$base/player.start = start
 #	$CPUParticles2D.start = start
 	if scroll && timer > 1 && abs($base/player/Camera2D.position.y) < 500:
 		start = true
